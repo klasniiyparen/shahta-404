@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/app-icon.jpg" width="120" alt="SHAHTA 404 emblem">
+<a href="https://klasniiyparen.github.io/shahta-404/"><img src="promotion-banner.jpg" width="100%" alt="SHAHTA 404 2.0 — Awakening of the Depths"></a>
+
+<sub>Official promotional artwork · click to play</sub>
 
 # SHAHTA 404 · 2.0
 
@@ -34,6 +36,12 @@ The current game interface is in Russian. This English page introduces the proje
 | Progress | Guest mode, tutorial, accounts, local and cloud saves |
 
 Online account functions are implemented, but end-to-end testing on live devices remains pending.
+
+<div align="center">
+<img src="promotion-features.jpg" width="100%" alt="Promotional illustration of game features">
+
+<sub>Promotional artwork in Russian, not an actual screenshot.</sub>
+</div>
 
 ## Screenshots
 

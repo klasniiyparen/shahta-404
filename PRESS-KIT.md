@@ -18,6 +18,18 @@
 
 ## Материалы
 
+### Рекламная графика
+
+![Главная рекламная обложка](promotion-banner.jpg)
+
+[Открыть обложку в полном размере](promotion-banner.jpg)
+
+![Презентация механик](promotion-features.jpg)
+
+[Открыть презентацию в полном размере](promotion-features.jpg)
+
+### Иконка и реальные скриншоты
+
 - [Фирменная иконка](assets/app-icon.jpg)
 - [Реальный стартовый экран](screenshots/start.png)
 - [Реальный экран бурения](screenshots/drilling.png)
